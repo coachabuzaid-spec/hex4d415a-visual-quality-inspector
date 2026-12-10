@@ -1,0 +1,8 @@
+{
+    "version":  "v0.2.0-preview",
+    "local_tests_passed":  16,
+    "private_release_verified":  true,
+    "release_assets_digest_verified":  2,
+    "scope":  "Direct local MP4 inspection with bounded FFmpeg sampling. Tested on two actual internal procedural showcase videos (15 samples each); no heuristic flags, but no vision-model or artistic approval. Requires separately installed trusted FFmpeg and FFprobe.",
+    "commercial_ready":  false
+}

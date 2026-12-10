@@ -1,6 +1,6 @@
 # HEX4D415A | AI Visual Quality Inspector
 
-**Private evaluation preview — v0.1.0-preview**
+**Private evaluation preview - v0.2.0-preview**
 
 Offline pixel-based motion screening and structured quality-review gates for local media workflows.
 
@@ -10,7 +10,7 @@ Offline pixel-based motion screening and structured quality-review gates for loc
 | Planned pricing | USD 149 / workstation / specified major version |
 | Proprietary integration | Private |
 | Preview runtime | Python 3.12; standard library only |
-| Evidence | 13 local integration tests; 14 synthetic grayscale frames |
+| Evidence | 16 local tests; latest qualification evidence |
 
 ## Verified preview capabilities
 
@@ -39,3 +39,8 @@ These fixtures test deterministic rules, not real-world vision accuracy. No AI m
 ## Before commercial availability
 
 General image/video decoding, trained vision model integration and licensing, real-world validation, calibration of thresholds, installer, independent security review, final commercial terms, and verified payment/delivery remain pending. No proprietary code, personal media, private production assets, model weights or credentials are distributed here. Planned pricing is not a checkout offer. Public issues are for non-confidential product questions only.
+## Latest qualification: v0.2.0-preview
+
+Direct local MP4 inspection with bounded FFmpeg sampling. Tested on two actual internal procedural showcase videos (15 samples each); no heuristic flags, but no vision-model or artistic approval. Requires separately installed trusted FFmpeg and FFprobe.
+
+[Qualification summary](latest-qualification.json). Private release verified; not available for purchase.
