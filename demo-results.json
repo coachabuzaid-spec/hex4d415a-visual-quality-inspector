@@ -1,0 +1,72 @@
+{
+    "version":  "0.1.0-preview",
+    "fixture":  "synthetic grayscale pixels",
+    "reports":  {
+                    "motion":  {
+                                   "flags":  [
+
+                                             ],
+                                   "mean_pixel_change":  12.5,
+                                   "unique_samples":  5,
+                                   "state":  "review_required",
+                                   "limitation":  "Heuristic screening only; cannot establish realism, meaningful motion or artistic quality.",
+                                   "frame_count":  5,
+                                   "approved":  false
+                               },
+                    "blank":  {
+                                  "flags":  [
+                                                "static_or_duplicate",
+                                                "low_contrast_or_blank"
+                                            ],
+                                  "mean_pixel_change":  0.0,
+                                  "unique_samples":  1,
+                                  "state":  "review_required",
+                                  "limitation":  "Heuristic screening only; cannot establish realism, meaningful motion or artistic quality.",
+                                  "frame_count":  3,
+                                  "approved":  false
+                              },
+                    "static":  {
+                                   "flags":  [
+                                                 "static_or_duplicate"
+                                             ],
+                                   "mean_pixel_change":  0.0,
+                                   "unique_samples":  1,
+                                   "state":  "review_required",
+                                   "limitation":  "Heuristic screening only; cannot establish realism, meaningful motion or artistic quality.",
+                                   "frame_count":  3,
+                                   "approved":  false
+                               },
+                    "abrupt":  {
+                                   "flags":  [
+                                                 "static_or_duplicate",
+                                                 "abrupt_change_review",
+                                                 "low_contrast_or_blank"
+                                             ],
+                                   "mean_pixel_change":  255.0,
+                                   "unique_samples":  2,
+                                   "state":  "review_required",
+                                   "limitation":  "Heuristic screening only; cannot establish realism, meaningful motion or artistic quality.",
+                                   "frame_count":  3,
+                                   "approved":  false
+                               }
+                },
+    "reviews":  {
+                    "complete":  {
+                                     "status":  "OWNER_REVIEW",
+                                     "score":  100.0,
+                                     "commercial_release":  false
+                                 },
+                    "critical":  {
+                                     "status":  "REJECT",
+                                     "reason":  "critical defect",
+                                     "commercial_release":  false
+                                 },
+                    "missing":  {
+                                    "status":  "HOLD",
+                                    "reason":  "invalid or incomplete ratings",
+                                    "commercial_release":  false
+                                }
+                },
+    "models_called":  false,
+    "commercial_release":  false
+}
